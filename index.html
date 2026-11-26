@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>卓と盤の部屋</title>
+<meta name="description" content="ブラウザーで遊べる卓と盤のゲーム7作。コンピューター相手にも、招待リンクで離れた人とも遊べます。">
+<style>
+  :root { --bg: #0d0f12; --card: #171a1f; --line: #2b3038; --ink: #ece6d8; --dim: #a59d8d; --gold: #e0b76a; }
+  * { box-sizing: border-box; }
+  html { background: var(--bg); }
+  body { margin: 0; min-height: 100vh; background: radial-gradient(ellipse at 50% -10%, #2a2216 0%, var(--bg) 55%) no-repeat; color: var(--ink);
+    font-family: "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif JP", serif; line-height: 1.7; }
+  main { width: min(980px, 100% - 32px); margin: 0 auto; padding: 48px 0 56px; }
+  h1 { margin: 0; font-size: clamp(28px, 5vw, 40px); letter-spacing: .24em; font-weight: 600; }
+  .lede { margin: 10px 0 0; color: var(--dim); font-family: system-ui, sans-serif; font-size: 15px; }
+  ul { list-style: none; margin: 32px 0 0; padding: 0; display: grid; gap: 14px; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); }
+  li a { display: flex; flex-direction: column; gap: 6px; height: 100%; padding: 18px 20px 16px; border: 1px solid var(--line); border-radius: 10px;
+    background: var(--card); color: inherit; text-decoration: none; transition: border-color .15s, transform .15s; }
+  li a:hover, li a:focus-visible { border-color: var(--gold); transform: translateY(-2px); outline: none; }
+  .name { font-size: 21px; letter-spacing: .12em; color: #f6eedc; }
+  .what { font-family: system-ui, sans-serif; font-size: 14px; color: var(--ink); }
+  .who { margin-top: auto; padding-top: 6px; font-family: system-ui, sans-serif; font-size: 12.5px; color: var(--gold); }
+  .how { margin: 36px 0 0; padding: 18px 20px; border: 1px solid var(--line); border-radius: 10px; background: rgba(23, 26, 31, .7);
+    font-family: system-ui, sans-serif; font-size: 14px; color: var(--dim); }
+  .how h2 { margin: 0 0 6px; font-family: inherit; font-size: 15px; color: var(--ink); letter-spacing: .08em; }
+  .how p { margin: 6px 0; }
+  footer { margin-top: 28px; font-family: system-ui, sans-serif; font-size: 12px; color: #7d766a; }
+</style>
+</head>
+<body>
+<main>
+  <h1>卓と盤の部屋</h1>
+  <p class="lede">ブラウザーで遊べる卓と盤のゲーム7作です。コンピューターを相手に、または招待リンクで離れた人と遊べます。インストールもアカウントも要りません。</p>
+  <ul>
+    <li><a href="glass-mahjong.html"><span class="name">透牌麻雀</span><span class="what">透明な牌が混ざった麻雀。見える牌から、相手の手を読んでいく。</span><span class="who">人は2〜4人（空いた席はコンピューター）</span></a></li>
+    <li><a href="clear-mahjong.html"><span class="name">クリア麻雀</span><span class="what">向かいの相棒と組み、決まった5つの役を先にそろえた組の勝ち。</span><span class="who">人は2〜4人（空いた席はコンピューター）</span></a></li>
+    <li><a href="futari-mahjong.html"><span class="name">二人麻雀</span><span class="what">聴牌を宣言した攻め手と、待ちを2つ言い当てる守り手の1対1。</span><span class="who">二人で</span></a></li>
+    <li><a href="seventeen-steps.html"><span class="name">十七歩</span><span class="what">34枚から聴牌を組み、17回ずつ牌を切り合う二人の麻雀。</span><span class="who">二人で</span></a></li>
+    <li><a href="one-poker.html"><span class="name">ワン・ポーカー</span><span class="what">手札2枚から1枚を伏せて出し、ライフを賭ける一枚勝負。</span><span class="who">二人で</span></a></li>
+    <li><a href="chika-chinchiro.html"><span class="name">地下チンチロ</span><span class="what">どんぶり1つとサイコロ3つ。裸電球の下のチンチロリン。</span><span class="who">人は2〜7人（6・8・10人の卓。残りはコンピューター）</span></a></li>
+    <li><a href="tensou.html"><span class="name">天層</span><span class="what">駒を三段まで重ねられる、オリジナルの盤上ゲーム。</span><span class="who">二人で</span></a></li>
+  </ul>
+  <section class="how">
+    <h2>人と遊ぶには</h2>
+    <p>ゲームの最初の画面で「オンライン対戦」（ワン・ポーカーは「友だちと対戦」）を押すと部屋ができ、招待リンクが出ます。そのリンクを LINE やメールで送り、相手が開けば同じ部屋に入れます。</p>
+    <p>相手を見つけるのに公開の中継サーバーを使い、やりとりの中身はリンクの鍵で暗号にしてあります。リンクを知っている人は誰でも入れるので、遊ぶ相手にだけ送ってください。</p>
+  </section>
+  <footer>原作のあるゲームは、決まりの仕組みだけを使った非公式の作品で、原作の登場人物・絵・台詞は使っていません。使っている部品の使用許諾は、各ゲームのページの中にあります。</footer>
+</main>
+</body>
+</html>
